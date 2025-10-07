@@ -5,9 +5,9 @@ A clean, modern theme switcher with light, dark, and system modes.
 ## What it does
 
 - Three theme modes: light, dark, and system (follows your OS preference)
+- Direct theme switching - click any mode directly without cycling
 - Smooth animations and transitions
 - Remembers your choice
-- Works everywhere - just copy the files
 
 ## Live demo
 
