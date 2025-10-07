@@ -2,6 +2,8 @@
 
 A clean, modern theme switcher with light, dark, and system modes.
 
+![Light Theme](screenshot_light.png) ![System Theme](screenshot_system.png) ![Dark Theme](screenshot_dark.png)
+
 ## What it does
 
 - Three theme modes: light, dark, and system (follows your OS preference)
